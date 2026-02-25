@@ -5,7 +5,7 @@ class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
       return const FirebaseOptions(
-        apiKey: 'AIzaSyAm5amNZR3Msr7TPTrqBl1E0Rpj-iqOcag',
+        apiKey: 'insertAPIkeyhere',
         authDomain: 'wvsu-coop-b6ab4.firebaseapp.com',
         projectId: 'wvsu-coop-b6ab4',
         storageBucket: 'wvsu-coop-b6ab4.appspot.com',
